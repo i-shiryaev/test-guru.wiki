@@ -1,1 +1,1 @@
-![ER Diagram](https://image.ibb.co/kDvFMp/er_new.png)
+![ER Diagram](https://image.ibb.co/fazNZ9/er_new1.png)
